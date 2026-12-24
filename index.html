@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Shatter Room</title>
 <meta name="description" content="Smash coloured glass, then turn the pieces into a stained-glass window.">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <style>
 html,body{margin:0;height:100%;background:#f3ddd0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
 canvas{position:fixed;inset:0;width:100%;height:100%;display:block;outline:none}
@@ -16,19 +18,19 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;outline:none}
 </head>
 <body>
 <canvas id="unity-canvas" tabindex="-1"></canvas>
-<div id="loader"><div id="label">Shatter Room</div><div id="track"><div id="fill"></div></div></div>
-<script src="Build/59269cedba/Web.loader.js"></script>
+<div id="loader"><img src="icon.png" alt="" width="112" height="112" style="border-radius:26px"><div id="label">Shatter Room</div><div id="track"><div id="fill"></div></div></div>
+<script src="Build/843ca14e15/Web.loader.js"></script>
 <script>
 const canvas = document.getElementById("unity-canvas");
 canvas.addEventListener("contextmenu", e => e.preventDefault());
 createUnityInstance(canvas, {
-  dataUrl: "Build/59269cedba/Web.data.unityweb",
-  frameworkUrl: "Build/59269cedba/Web.framework.js.unityweb",
-  codeUrl: "Build/59269cedba/Web.wasm.unityweb",
+  dataUrl: "Build/843ca14e15/Web.data.unityweb",
+  frameworkUrl: "Build/843ca14e15/Web.framework.js.unityweb",
+  codeUrl: "Build/843ca14e15/Web.wasm.unityweb",
   streamingAssetsUrl: "StreamingAssets",
   companyName: "Shatter Room",
   productName: "Shatter Room",
-  productVersion: "0.5.1",
+  productVersion: "0.6.0",
   devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2)
 }, p => { document.getElementById("fill").style.width = Math.round(p * 100) + "%"; })
   .then(() => document.getElementById("loader").classList.add("done"))
